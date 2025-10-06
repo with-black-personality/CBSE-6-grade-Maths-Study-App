@@ -10,6 +10,12 @@ from typing import Dict, Any, Tuple, List, Callable, Optional
 
 import streamlit as st
 
+# =============================
+# Personalization (edit these)
+# =============================
+STUDENT_NAME = "Ira" # Your daughter's name
+SCHOOL_NAME = "CBSE Grade 6" # e.g., "GIIS Balewadi"
+
 # ---------------------------------
 # Utilities
 # ---------------------------------
@@ -750,3 +756,4 @@ st.caption(
     "This app is a learning aid. Encourage reasoning with hints before checking answers. "
     "Extend with worksheets, progress charts, and more geometry visuals as next steps."
 )
+
